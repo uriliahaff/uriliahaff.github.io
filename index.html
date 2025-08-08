@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invisible Google Team Tools</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.4.3/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-tr from-gray-900 via-blue-900 to-gray-800 text-white min-h-screen font-sans flex flex-col items-center justify-start py-12 px-6">
+
+<body>
+  <h1>Invisible Google Team Tools</h1>
+
+  <div class="card">
+    <h2>Prohibited LLM Filter</h2>
+    <p>Filter the Hubstaff Apps and URLs report for the use of prohibited LLMs like ChatGPT, Claude, etc.</p>
+    <div class="checkbox-list">
+        <label><input type="checkbox" id="selectAll" /> <strong>Select All</strong></label>
+        <div id="checkboxContainer" class="checkbox-grid-container"></div>
+    <form id="gptFilterForm">
+      <label for="urlsFile">Upload CSV File</label>
+      <input type="file" id="urlsFile" name="urlsFile" accept=".csv">
+
+      <button type="submit">Filter Now</button>
+    </form>
+  </div>
+
+  <footer style="text-align: center;">
+    © 2025 Uriel Liahaff
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.0/papaparse.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.1/moment.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script type="module" src="script.js" defer></script>
+</body>
+</html>
